@@ -1,0 +1,3 @@
+# Keep the generated SE directory in the repository.
+# WAV files can be generated locally or by CI.
+# Remove this file after actual WAV output files are committed.
